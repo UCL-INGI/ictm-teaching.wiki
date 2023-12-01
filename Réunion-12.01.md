@@ -1,6 +1,6 @@
 # App encadrement 01/12/2023
 
-Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Donatien Schmitz
+Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
 Absents : on s'en fiche :-)
 
@@ -10,9 +10,11 @@ Absents : on s'en fiche :-)
 
 # Analyse du schéma de la base de données
 
-Narjis explique avoir retravaillé le fichier de base de données SQLite et avoir rajouté/conservés quelques enumérations telles que MaterialAssistant, MaterialStudent et ResearchField qui étaient un peu longues. Elle indique que CourseTeacher et EvaluationTeacher étaient vides et ne sait pas s'il est pertinent de les conserver. Elle est passée de 37 à 25 tables.
+Narjis explique avoir retravaillé le fichier de base de données SQLite et avoir rajouté/conservés quelques énumérations telles que `MaterialAssistant`, `MaterialStudent` et `ResearchField` qui étaient un peu longues. Elle indique que `CourseTeacher` et `EvaluationTeacher` étaient vides et ne sait pas s'il est pertinent de les conserver. Elle est passée de 37 à 25 tables.
 
 ![](https://i.ibb.co/GC6cjy0/Microsoft-Teams-image.jpg)
+
+Lucile indique que l'on va conserver CourseEvaluation
 
 # Squelette de l'application
 
