@@ -46,5 +46,6 @@ Il fait une démo de l'interaction entre le SP et l'IdP et précise que les cham
 # Todo
 
 Pour le 15 décembre :
-- Proposer une première représentation SQLAlchemy de la base de données.
-- Fixer la formule de travail pour le Q2 en fonction des disponibilités.
+- Narjis : Proposer une première représentation SQLAlchemy de la base de données.
+- Tous (qui contribuent) : configuration de l'environnement de développement et prise en main du squelette de l'application
+- Tous : Fixer la formule de travail pour le Q2 en fonction des disponibilités.
