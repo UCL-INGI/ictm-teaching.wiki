@@ -1,4 +1,4 @@
-# 17 novembre
+# 17 novembre 2023
 
 Présents : Céline Deknop, Lucile Dierckx, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
