@@ -1,7 +1,6 @@
+# 17 novembre
 
 Présents : Céline Deknop, Lucile Dierckx, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
-
-Absents : on s'en fiche :-)
 
 # Ordre du jour
 1. Analyse schéma existant de la base de données
