@@ -1,7 +1,5 @@
 Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
-Absents : on s'en fiche :-)
-
 # Ordre du jour
 1. Analyse du schéma de la base de données
 1. Squelette de l'application
