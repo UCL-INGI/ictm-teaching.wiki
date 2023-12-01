@@ -1,4 +1,3 @@
-# App encadrement 17/11/2023
 
 Présents : Céline Deknop, Lucile Dierckx, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
