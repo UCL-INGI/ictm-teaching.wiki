@@ -8,7 +8,7 @@ Absents : on s'en fiche :-)
 1. Analyse schéma existant de la base de données
 1. Organisation du travail
 
-## Analyse du schéma existant de la DB
+# Analyse du schéma existant de la DB
 
 Donatien propose de repartir de la base de données précédente et de voir ce qui est bon à reprendre. On fait le tour des tables.
 
