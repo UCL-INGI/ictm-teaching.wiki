@@ -16,6 +16,7 @@ Narjis explique avoir retravaillé le fichier de base de données SQLite et avoi
 
 Les `ResearchFields` ne sont pas vraiment utile car on sait l'extraire du nom des cours. Réseaux, software, IA peuvent etre devinés depuis le titre. Louis se demande si c'est vrai en ELEN.
 
+On se demande ce qu'est `MaterialAssistant`. Cela sert aux évaluation. Lucile explique que ça ne servira plus car l'évaluation doit être simplifiée. On peut ainsi se passer de cette table et de `CourseMaterialAssistant`. Lucile suppose que d'autres tables ont la même utilité et peuvent être supprimée. C'est le cas de `MateriaStudent`et `EvaluationMaterialStudent`. Lucile indique qu'on peut remettre en question toutes les tables liées à l'évaluation.
 
 Lucile indique que l'on va conserver CourseEvaluation mais que plusieurs champs peuvent être supprimés. Le contenu des évaluations est rediscuté.
 
