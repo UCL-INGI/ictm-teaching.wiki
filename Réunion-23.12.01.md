@@ -1,4 +1,4 @@
-# 1 décembre 2023
+**1 décembre 2023**
 
 Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
