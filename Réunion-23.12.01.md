@@ -4,6 +4,7 @@ Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Na
 
 # Ordre du jour
 1. Analyse du schéma de la base de données
+1. Evaluations
 1. Squelette de l'application
 
 # Analyse du schéma de la base de données
