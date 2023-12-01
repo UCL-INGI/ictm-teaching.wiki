@@ -1,5 +1,3 @@
-# App encadrement 01/12/2023
-
 Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
 Absents : on s'en fiche :-)
