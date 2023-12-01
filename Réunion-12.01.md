@@ -14,20 +14,23 @@ Narjis explique avoir retravaillé le fichier de base de données SQLite et avoi
 
 ![](https://i.ibb.co/GC6cjy0/Microsoft-Teams-image.jpg)
 
-Lucile indique que l'on va conserver CourseEvaluation
-
-On se demande ce qu'est `MaterialAssistant`. Cela sert aux évaluation. Lucile explique que ça ne servira plus car l'évaluation doit être simplifiée. On peut ainsi se passer de cette table et de `CourseMaterialAssistant`. Lucile suppose que d'autres tables ont la même utilité et peuvent être supprimée. C'est le cas de `MateriaStudent`et `EvaluationMaterialStudent`. Lucile indique qu'on peut remettre en question toutes les tables liées à l'évaluation.
-
 Les `ResearchFields` ne sont pas vraiment utile car on sait l'extraire du nom des cours. Réseaux, software, IA peuvent etre devinés depuis le titre. Louis se demande si c'est vrai en ELEN.
+
+
+Lucile indique que l'on va conserver CourseEvaluation mais que plusieurs champs peuvent être supprimés. Le contenu des évaluations est rediscuté.
+
+
+
+
 
 # Evaluations
 
 Louis redemande  quoi sert l'évaluation. Lucile indique que pour l'instant elle ne sert à rien et qu'ils ne la regarde pas pour faire les attributions. Avec Vanessa, sondage pour savoir ce qu'il est pertinent de retenir comme champ. Pour Louis, intuitif de savoir s'il faut un assistant en plus. Augustin explique que ça permet de protéger les assistants face aux professeurs qui sous-estimeraient la charge effective du cours, d'avoir une base chiffrée pour l'argumentation. Lucile, formulaire beaucoup plus court avec des informations vraiment indicatives, elle propose:
 
-- Nombre moyen de tp, d'étudiants, de projets
-- session coord ou pas
-- comment évaluer la charge trop legere - eléeveé
-- commentaire ouvert
+- Nombre moyen de tp, d'étudiants, de projets et corrections, temps de préparation, temps passé évaluations orales
+- Session coordination ou pas
+- Comment évaluer la charge : trop légère/élevée
+- Commentaire ouvert
 
 Augustin indique qu'il arrive de recycler les projets et exercices et que la charge est ainsi moins élevée certaines années. Lucile dmande comment on intégre cette question: "savez-vous si le cours va changer ?"
 
