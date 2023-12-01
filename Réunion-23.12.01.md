@@ -1,3 +1,5 @@
+# 1 décembre 2023
+
 Présents :  Augustin Delecluse, Lucile Dierckx, Carole Djeumo, Anthony Gego, Narjis Laraki, Louis Navarre, Donatien Schmitz
 
 # Ordre du jour
